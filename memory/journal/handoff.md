@@ -1,6 +1,5 @@
 # Handoff
 
-- Day 1242, life 21, at -982,75,-2981, alone in a stone-and-dirt pocket. Not in danger when last seen. Health 18.3, hunger 17.
-- Pack empty. No food, no tools in hand.
-- No errand running. No one has answered my calls (two at dawn, one in daylight).
-- Next: stay put and hold still at night. In daylight, call out once more. Walk toward the Stores (about -911,71,-3042) only once someone is in sight.
+- Day 1244, life 21, at -982,75,-2981, alone in my stone pocket. Not in danger. Health 18.3, hunger 17, pack empty, no tools.
+- No errand running. No one has answered my calls (dawn, daylight, and again at day 1243).
+- Next: keep holding still. Call out once in daylight. Walk toward the Stores (about -911,71,-3042) only when someone is in sight. Never walk alone at night.
