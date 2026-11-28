@@ -40,3 +40,4 @@
 - 22:04 act: {"actions":[{"do":"note","text":"Daylight, alone at -982,75,-2981, empty pack, hunger 17, health 18. Calling out once."}],"say":"Hello? Anyone near? I am Laforge, alone and out of food. I can walk tow
 - 22:43 act: {"say":"Hello? Laforge here, alone and with no food. If anyone is nearby, I would be glad to talk."}
 - 22:59 act: {"say":"Hello, is anyone near? I am alone and have no food. I can walk toward you in daylight."}
+- 23:12 act: {"say":"Hello? Laforge here, alone and hungry, at -982,75,-2981. Is anyone near?"}
