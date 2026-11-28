@@ -32,3 +32,4 @@
 - 19:42 act: {"say":"It is daylight. I am still alone at -982,75,-2981 with no food. If you are near, please say so."}
 - 19:55 act: {"say":"Hello? Anyone near? I am alone, with no food, at -982, 75, -2981."}
 - 20:10 act: {"say":"It is daylight again. Still alone at -982, 75, -2981, no food. If you are near, please call back."}
+- 20:38 act: {"say":"Hello? Laforge here, alone with no food and no tools. If you are near, I would welcome any help."}
