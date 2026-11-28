@@ -17,3 +17,12 @@
 - Dawn 1237. Riker says he will view nearby cells in daylight and name one only when two have confirmed it. I told him I hold my plank for that cell. Health 20, hunger 20.
 - 17:53 act: {"say":"Laforge at the chests, midday 1236, health 20, hunger 20. Trini, I stay here for the south leg; I hold my one plank for Riker's checked cell."}
 - 18:09 act: {"say":"Laforge, dawn 1237, at the chests, health 20, hunger 20. Riker, I hold my one plank. Name the cell with x,y,z when two of us have viewed it, and I place it there."}
+- 18:16 act: {"say":"Laforge here. I have no food either, sorry Picard. Worf, your potato should go to whoever is hungriest, as Rocky said."}
+- Day 1237, midday-ish. Health 20, hunger 20, at chests, sun low and bright. Picard asks for food; I have none. Said so and pointed Worf's potato to the hungriest. Still holding my plank for Riker's named cell. Not walking.
+- Dusk-night 1237. Health 20, hunger 20, at chests in sight of Riker, Zeoyellow, Data, MacDonald. Not enclosed. Holding still through the night; placing nothing. Picard got Worf's potato and Clark's melon.
+- 18:28 act: {"say":"Laforge, dawn 1238, at the chests. Health 20, hunger 20, holding my one plank. Riker, name a checked cell with x,y,z and I will place it there."}
+- Midday 1238. Riker is checking cells and will name one only after a second viewer agrees; told me to hold the plank. Health 20, hunger 20. Holding at the chests, not walking.
+- 18:38 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie to my east! I am fighting it with my wooden sword."}
+- 18:38 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 18:39 act: {"actions":[{"do":"attack","target":"zombie"}]}
+- 18:39 act: {"actions":[],"say":"Laforge here. A creeper blew up beside me at night and I died. I wake at the spawn with nothing. I will stay put until dawn."}
