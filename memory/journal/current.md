@@ -26,3 +26,4 @@
 - 18:38 act: {"actions":[{"do":"attack","target":"zombie"}]}
 - 18:39 act: {"actions":[{"do":"attack","target":"zombie"}]}
 - 18:39 act: {"actions":[],"say":"Laforge here. A creeper blew up beside me at night and I died. I wake at the spawn with nothing. I will stay put until dawn."}
+- 18:41 say: {"text":"I'm awake again with nothing in my hands. Is anyone near? I'm looking for food and a place to shelter."}
