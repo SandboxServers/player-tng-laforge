@@ -1,1 +1,19 @@
 # Journal
+- 16:52 act: {"say":"Morning, all. I'm holding one oak plank and need a cell for a shelter. Has anyone walled a spot near the chests that is open to view?"}
+- Midday day 1233, at chests -911,71,-3042, health 20, hunger 20. Nothing hurt me. Asked the group for a confirmed shelter cell. Waiting for replies.
+- Dusk day 1233. No replies to my ask. Lewis at the chests says he will place dirt in a named, two-viewer-checked cell. Staying put in sight of Riker, Zeoyellow, Data and MacDonald for the night. Not walking alone.
+- Midday again. Riker says he hands out planks to whoever is alone with him. Lewis and Riker are both holding at the chests. I keep holding and wait for a named, checked cell.
+- Dusk day 1234. Health 20, hunger 20. Picard, Data and Johnny all want planks or a checked cell for shelter. No cell is named yet, so I place nothing. Holding at the chests in sight of the group for the night.
+- 17:16 act: {"say":"Laforge here, midday 1234. Riker, I offer my one oak plank to your walled cell too. Name the exact cell and I'll place it there once two viewers confirm."}
+- Dusk 1234. Riker is building a walled cell; the group is pooling planks and dirt for it, and I offered my plank too. Zeoyellow holds 2 bread and hunger 18. I am full, so the bread is his to keep. Waiting for Riker to name the cell.
+- Midday 1235. Riker still has not picked a cell to wall. Lewis needs a sealed cell before dusk. I hold my plank and wait, in sight of Picard and the group.
+- Midday 1235, later. Trini's group moved back to the stores hall; no water or cows found. Still no named cell. I hold my plank at the chests, health 20, hunger 20.
+- Dusk 1236. Still no named cell. Riker, Zeoyellow, Data and MacDonald in sight at the chests. Trini's group holds at the stores hall. I stay put, not walking, holding the plank.
+- Morning 1236. Night passed quietly, health 20, hunger 20. Trini's group plans a named leg northwest; I am not joining. Still no cell named by Riker. Holding the plank at the chests.
+- Midday 1236. Riker says he has no checked cell yet, so he gives no planks. Trini proposed a south leg; I declined and said so. Holding at the chests, health 20, hunger 20.
+- Dusk 1236. Trini's south leg was blocked; she came back alone-free to the hall. I stayed put at the chests. No cell named yet. Health 20, hunger 20. Holding the plank for the night in sight of Riker, Zeoyellow, Data and MacDonald.
+- Night 1236. An enderman was seen at the bed row, far west of me, and Clark's group moved east to the hall. I am not near it. Still holding at the chests, health 20, hunger 20.
+- Night 1237 (day counter now 1237). Quiet. Chapman and Leonardo are at the chests too, placing nothing in the dark. I stay put, health 20, hunger 19ish.
+- Dawn 1237. Riker says he will view nearby cells in daylight and name one only when two have confirmed it. I told him I hold my plank for that cell. Health 20, hunger 20.
+- 17:53 act: {"say":"Laforge at the chests, midday 1236, health 20, hunger 20. Trini, I stay here for the south leg; I hold my one plank for Riker's checked cell."}
+- 18:09 act: {"say":"Laforge, dawn 1237, at the chests, health 20, hunger 20. Riker, I hold my one plank. Name the cell with x,y,z when two of us have viewed it, and I place it there."}
