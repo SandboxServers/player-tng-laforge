@@ -41,3 +41,5 @@
 - 22:43 act: {"say":"Hello? Laforge here, alone and with no food. If anyone is nearby, I would be glad to talk."}
 - 22:59 act: {"say":"Hello, is anyone near? I am alone and have no food. I can walk toward you in daylight."}
 - 23:12 act: {"say":"Hello? Laforge here, alone and hungry, at -982,75,-2981. Is anyone near?"}
+- 23:32 act: {"actions":[{"do":"note","text":"Day 1253, morning. Alone at -982,75,-2981, health 18.3, hunger 17, pack empty. Calling out once."}],"say":"Hello? I am Laforge, alone and out of food. Is anyone near?"
+- 23:44 act: {"actions":[{"do":"note","text":"Day 1254, morning. Still at -982,75,-2981, hunger 17, health 18.3. Second call-out."}],"say":"Laforge here, alone at the stone pocket, no food. If anyone is near, plea
