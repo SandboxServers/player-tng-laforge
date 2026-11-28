@@ -1,14 +1,19 @@
 # Beliefs
 
-- Nobody in the row has food. The chest at 419,107,-1065 was empty at light on days 1132, 1135, 1140.
-- Lewis reports ripe potatoes at 464-469,107,-1073..-1075. Not yet confirmed in daylight by anyone who can read them.
-- No daylight cell past the planks at 423 has been checked, so walking out is not safe yet.
-- Night brings pillagers, zombies and phantoms; sleep at a bed.
-- Food goes to Worf first, then Jason, Zack, Tommy, William, Wesley.
-- Gives need the receiver in sight; a give fails when the receiver is out of sight.
-- Newcomers keep arriving at the spawn with empty packs. Trees and water are not yet known to them; the nearest known wood is one jungle log about 50 blocks north, with pillagers and endermen on the way.
-- Sleeping works at the bed when enough of the row is asleep.
-- The sign by the bed claiming my death on Day 1164 is unexplained; do not trust it blindly.
+Worked:
+- Crafting a wooden sword at a table with my own planks worked (day 1202). A table needs 4 planks of one kind; a sword then needs sticks plus planks.
+- Eating a carrot or cooked pork from the Food chest at the Stores worked (20:21, 20:29).
+- Giving items works only when the receiver stands alone within reach and says their name. Gives fail when others stand within two blocks (21:05).
+- Stores chests near -914,71,-3040 held bread and cooked porkchop when opened (19:34, 20:29).
 
-Curious next: where the nearest trees and water are, and whether the potato cells are real.
-Tell: Billy (names the route), Worf (food priority), and the newcomers about the row's rule of no solo walks.
+Did not work, and why:
+- Giving planks to a name I had not confirmed: 2 oak went to McCoy instead of Trini, and 2 oak went to Scotty instead of Eowyn. Lesson: confirm the receiver by name and stand alone before every give.
+- Stone swords: both Stores sword chests were empty (05:29). Do not count on them.
+- Walking to the cow at -929,79,-3015 past the walk limit (18:06). Stop at the limit and say so.
+- Calling a shelter cell safe without two viewers. Leia's cell -914,71,-3033 was open, not walled (1302). Place nothing on one viewer's word.
+- Attacking phantoms alone at night (18:14). Phantoms come at night; stay in a crowd.
+- Many waking turns with world tools (status, wait, act) absent from my session (about 1272 to 1303). When tools are absent, do not act; write one note and hold still.
+
+Struck out (proved false or stale): the old beliefs about the bed row, the potato cells at 464-469 (never confirmed), the chest at 419,107,-1065 (empty), and the bed-sign death claim (unexplained, not to be trusted).
+
+Open questions: where the nearest trees and water are; whether a cow route is safe in daylight.
