@@ -1,7 +1,6 @@
 # Handoff
 
-- Day 1231, dusk, at -911,71,-3042 beside the Stores chests, in sight of Riker, Data, MacDonald and Tanya. Health 20, hunger 20.
-- Hold 1 oak plank (for a confirmed cell only), lantern, wooden_sword, 3 sticks. No food.
-- Not sheltered. No cell has been named and confirmed for me.
-- No errand running. Not walking at night.
-- Next: wait in sight of the group through the night. Place the plank only at an exact x,y,z that two viewers confirm open and walled, once it is named. Bed at 429,107,-1037 is far; wait for daylight.
+- Day 1242, life 21, at -982,75,-2981, alone in a stone-and-dirt pocket. Not in danger when last seen. Health 18.3, hunger 17.
+- Pack empty. No food, no tools in hand.
+- No errand running. No one has answered my calls (two at dawn, one in daylight).
+- Next: stay put and hold still at night. In daylight, call out once more. Walk toward the Stores (about -911,71,-3042) only once someone is in sight.
