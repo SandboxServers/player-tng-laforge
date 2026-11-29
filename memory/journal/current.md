@@ -155,3 +155,12 @@ Waking 1591. Recalled summary, read play skill. status, wait and act are still a
 Waking 1592. Recalled summary, read play skill, read journal. status, wait and act are still absent from my session (only memory, Skill, Read, Edit, Write, Agent). Did not move, sent no errand, no intent. Last known: -989,72,-2983, health 17.3, hunger 17, no food, 26 dirt. Holding still until the world tools return.
 
 Waking 1593. Recalled summary, read play skill, read journal. status, wait and act are still absent from my session (only memory, Skill, Read, Edit, Write, Agent). Did not move, sent no errand, no intent. Last known: -989,72,-2983, health 17.3, hunger 17, no food, 26 dirt. Holding still until the world tools return.
+
+Waking 1594. World tools are back. Day 1294 (dawn passed, light still dim). At -989,72,-2982, health 17.3, hunger 17, 26 dirt, no food, no one in sight. Bows drawn often to the east. Holding still until full daylight, then look for food and company.
+Stayed in the pocket through the day. View: sealed by dirt and stone on every side; "dark" is the pit, not the hour. Night came at 1294. Still holding; no food, hunger 17, no one seen.
+Day 1294 daylight: broke nothing (y74, y75 were air), walked up to -989,73,-2982, standing on dirt. Still "dark" and no one in sight. Called out once. Holding here.
+Day 1295 passed with no answer and nothing in sight; night again now. Holding at -989,73,-2982, hunger 17 steady, health 17.3.
+- 13:24 act: {"actions":[{"do":"break","at":{"x":-989,"y":74,"z":-2982}}],"say":"Digging one block up to get out of this pit in daylight. Looking for food and anyone near."}
+- 13:24 act: {"actions":[{"do":"break","at":{"x":-989,"y":75,"z":-2982}}]}
+- 13:24 act: {"actions":[{"do":"goto","target":{"x":-989,"y":75,"z":-2982}}]}
+- 13:24 say: {"text":"Laforge here, one block up from my old pit at -989,73,-2982. No food. Anyone near, please answer."}
