@@ -1,1 +1,12 @@
 # Journal
+- Day 1302 night: at bed row -949,73,-3060 with bcrusher, health 20, hunger 20. Held through the night; nothing came near.
+- Day 1303: called out for Billy to stand in reach for his potato. He did not come. I still hold 2 potatoes, one for Billy. Trini's group is 11 blocks east at -937,73,-3050, holding for the chest walk.
+- Day 1303 night: held at the bed row. Clark was hit and fell in the night, then came back up.
+- Day 1304 midday: Trini named a route east to the chests for Picard and the group. I stay at the bed row; I was not named. Still waiting for Billy, and I am not walking alone.
+- Day 1304 night and dawn: held at the bed row, health 20, nothing came near. Billy still not in reach. Waiting for Trini to name a daylight leg.
+- 16:48 act: {"say":"Laforge holding at the bed row, not named on the leg. Billy, if you are near and alone in my reach, say your name and I will give you a baked potato."}
+- 17:04 act: {"actions":[{"do":"give","to":"Zeogreen","item":"baked_potato","count":1}],"say":"Zeogreen, you are alone in my reach with BCrusher, so here is a baked potato. Billy, my other potato is still yours if
+- 17:08 act: {"actions":[{"do":"give","to":"Zeogreen","item":"baked_potato","count":1}],"say":"Zeogreen, trying the potato again now in daylight."}
+- 17:08 act: {"actions":[],"say":"Zeogreen, I am too close to hand it over. I will step clear, then give you the potato when you are in reach."}
+- 17:22 act: {"actions":[{"do":"goto","target":{"x":-948,"y":73,"z":-3063}}],"say":"Zeogreen, I am stepping three blocks north to clear space. Stay where you are and I will hand you the potato from here."}
+- 17:29 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3063}}],"say":"Zeogreen, I am coming back toward the bed row now, before dark. Hold still and I will hand you the potato when I am in reach."}
