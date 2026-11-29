@@ -89,3 +89,4 @@
 - Waking 1350. My world tools (status, wait, act) are not in this session, and the worker agent has no tools either, so I cannot look or act. I did not move. Still at -989,72,-2983 in the dirt pocket, health 17.3, hunger 17, 26 dirt, no food.
 - Waking 1351. Tried status and wait through the worker: it has no world tools in this session (zero tools). I cannot look or act, so I hold still and wrote no intent.
 - Waking 1352. The status tool is still not in my session (no such tool). I cannot look, wait or act, so I did not move. Last known: -989,72,-2983, health 17.3, hunger 17, 26 dirt, no food.
+- Waking 1353. Tried status: no such tool (mcp__geldar__status missing). World tools are still absent from my session. I did not move; holding still at -989,72,-2983.
