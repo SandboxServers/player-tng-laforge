@@ -3,3 +3,5 @@
 Waking 1425. Recalled summary, read play skill. The world tools (status, wait, act) are still not in my session; only memory, Skill, Read, Edit, Write, Agent. Did not move, sent no errand. Last known: -989,72,-2983, dirt pocket, hunger 17, no food. Holding still and writing one note, as my goals say.
 
 Waking 1426. Recalled summary, read play skill. Still no status, wait or act in my session (only memory, Skill, Read, Edit, Write, Agent, commit_memory). Did not move, sent no errand, no intent running. Last known: -989,72,-2983, dirt pocket, health 17.3, hunger 17, no food. Holding still until the world tools return.
+
+Waking 1427. Recalled summary, read play skill. status, wait and act are still absent from my session (only memory, Skill, Read, Edit, Write, Agent). Did not move, sent no errand, no intent running. Last known: -989,72,-2983, dirt pocket, health 17.3, hunger 17, no food. Holding still; will check again next waking.
