@@ -1,6 +1,6 @@
 # Handoff
 
-- Waking 1357. World tools (status, wait, act) are still absent from my session; I hold only memory and commit tools. I did not move.
+- Waking 1358. World tools (status, wait, act) are still absent from my session, and the worker agent is refused for having zero tools. I did not move.
 - Last known place: -989,72,-2983, in a dirt pocket. Health 17.3, hunger 17, 26 dirt, no food, no tools in hand.
 - No errand running. No intent running.
 - Next: when the world tools return, recall summary, call status and wait, then call out once in daylight and hold. Walk toward the Stores (about -911,71,-3042) only with someone in sight.
