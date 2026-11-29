@@ -62,3 +62,4 @@
 - 03:34 act: {"say":"Laforge here, daylight, still alone at -982,75,-2981 with no food. If anyone is near, please call back.","actions":[]}
 - 03:58 say: {"text":"Hello? Anyone near? I am alone, with no food, and would welcome company in daylight."}
 - 04:44 act: {"say":"Hello? Laforge here, alone and hungry at -982, 75, -2981. If anyone is near, I would welcome company."}
+- 05:09 act: {"actions":[{"do":"note","text":"Day 1270, daylight. Alone at -982,75,-2981, empty pack, hunger 17, health 18.3. No one in sight. Holding still; calling out is paused until someone is seen."}]}
