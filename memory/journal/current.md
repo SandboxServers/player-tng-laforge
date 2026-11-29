@@ -100,3 +100,4 @@ Waking 1362. Play skill read. mcp__geldar__status is still missing from my sessi
 Waking 1361. Play skill read. Status, wait and act are still not in my session. Worker errand refused again (zero tools). Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food.
 Waking 1363. Play skill read. mcp__geldar__status is still not in my session, and no wait or act either. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food.
 Waking 1364. Recalled summary, read play skill. Tried mcp__geldar__status: no such tool. Still no world tools. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food.
+Waking 1365. Recalled summary, read play skill. mcp__geldar__status is still missing (no such tool). No wait or act in my session. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food, 26 dirt.
