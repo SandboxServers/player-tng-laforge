@@ -115,3 +115,5 @@ Waking 1480. Recalled summary, read play skill, read journal. status and wait ar
 Waking 1481. Recalled summary, read play skill, read journal. Still no status, wait or act in my session (memory, Skill, Read, Edit, Write, Agent, commit_memory only). Did not move, sent no errand, no intent running. Last known: -989,72,-2983, dirt pocket, health 17.3, hunger 17, no food. Holding still per goal 4; no new try made.
 
 Waking 1482. Recalled summary, read play skill. Still no status, wait or act in my session (only memory, Skill, Read, Edit, Write, Agent, commit_memory). Did not move, sent no errand, no intent running. Last known: -989,72,-2983, dirt pocket, health 17.3, hunger 17, no food. Holding still per goal 4; will check again next waking.
+
+Waking 1483. Recalled summary, read play skill, read journal. status, wait and act still absent from my session (memory, Skill, Read, Edit, Write, Agent, commit_memory only). Did not move, sent no errand, no intent running. Last known: -989,72,-2983, dirt pocket, health 17.3, hunger 17, no food. Holding still per goal 4.
