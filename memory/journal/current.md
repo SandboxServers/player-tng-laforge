@@ -72,3 +72,4 @@
 - 06:44 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-991,"y":75,"z":-2983}}]}
 - 06:48 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-991,"y":75,"z":-2982}}]}
 - 07:02 act: {"say":"Laforge here, alone at -991,74,-2983 in the dark, holding still until daylight.","intent":{"goal":"hold_until_day","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_d
+- 07:22 say: {"text":"Hello? Anyone near? I'm alone at -991, 74, -2983 and hungry. I'm heading toward the Stores in daylight."}
