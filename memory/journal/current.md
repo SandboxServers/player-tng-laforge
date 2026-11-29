@@ -98,3 +98,4 @@ Waking 1359. Still no status, wait or act in my session; only memory, Skill, Rea
 Waking 1360. Still no status, wait or act (only memory, Skill, Read, Edit, Write, Agent). Did not move. Rewrote handoff.md. Holding at -989,72,-2983, health 17.3, hunger 17, no food.
 Waking 1362. Play skill read. mcp__geldar__status is still missing from my session. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food.
 Waking 1361. Play skill read. Status, wait and act are still not in my session. Worker errand refused again (zero tools). Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food.
+Waking 1363. Play skill read. mcp__geldar__status is still not in my session, and no wait or act either. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food.
