@@ -48,3 +48,4 @@
 - 00:06 act: {"say":"Laforge here, daylight, still alone at -982,75,-2981 with no food. If anyone is in sight, please call back.","actions":[]}
 - 00:15 act: {"say":"Hello? Is anyone near? I have no food and no pack. I'm holding still here until daylight.","reasoning":"Alone, empty pack, no one in sight. Call out once and wait for an answer."}
 - 00:25 act: {"say":"Laforge, daylight day 1256, still alone at -982,75,-2981 with no food. If anyone is near, please call back.","reasoning":"Daylight, nobody in sight. One call, then hold until someone shows."}
+- 00:30 act: {"say":"Hello? I am alone here with no food. If anyone is near, I would be glad of company."}
