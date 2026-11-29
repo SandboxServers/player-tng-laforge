@@ -76,3 +76,6 @@
 - 07:46 act: {"actions":[{"do":"note","text":"Day 1278, daylight. Still alone at -991,74,-2983, hunger 17, health 18.3, pack 23 dirt. Called out once; holding for someone in sight."}],"say":"Laforge here, daylight
 - 08:06 act: {"actions":[{"do":"note","text":"Day 1279, daylight. Night passed quietly at -991,74,-2983. Still alone, hunger 17, health 18.3. Holding; no one in sight."}]}
 - 08:23 say: {"text":"Hello, is anyone near? I am Laforge, alone and hungry. I am heading toward the Stores only with someone in sight."}
+- 08:34 act: {"actions":[{"do":"place","block":"dirt","at":"feet"}],"say":"Anyone near? I am alone at dusk, out of food, and holding still here for the night."}
+- 08:38 act: {"actions":[{"do":"note","text":"Night 1280 at -991,74,-2983. Alone, hunger 17, health 18.3. One dirt place failed (someone else's block above). Holding still until daylight."}]}
+- 08:42 act: {"actions":[],"say":"Dawn. Laforge here, alone at -991,74,-2983, no food. If anyone is in sight, please call back."}
