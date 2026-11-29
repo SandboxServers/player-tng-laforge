@@ -51,3 +51,4 @@
 - 00:30 act: {"say":"Hello? I am alone here with no food. If anyone is near, I would be glad of company."}
 - 00:42 act: {"say":"Hello? Anyone near? I have no food and no tools, and I am looking for the group at the Stores.","intent":{"goal":"call_out_and_hold","program":"rest","arguments":{},"wake_on":["directly_addres
 - 00:43 act: {"say":"Still here at the same spot. If anyone hears me, I would welcome a hand toward the Stores."}
+- 00:56 act: {"say":"Hello? I'm Geordi, alone here with no food. If anyone is near, I'd be glad of company.","actions":[]}
