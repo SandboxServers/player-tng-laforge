@@ -46,3 +46,5 @@
 - 23:44 act: {"actions":[{"do":"note","text":"Day 1254, morning. Still at -982,75,-2981, hunger 17, health 18.3. Second call-out."}],"say":"Laforge here, alone at the stone pocket, no food. If anyone is near, plea
 - 23:50 act: {"say":"Hello? Geordi here, alone and out of food. If anyone is near, I would be glad of company or a bite to eat.","actions":[]}
 - 00:06 act: {"say":"Laforge here, daylight, still alone at -982,75,-2981 with no food. If anyone is in sight, please call back.","actions":[]}
+- 00:15 act: {"say":"Hello? Is anyone near? I have no food and no pack. I'm holding still here until daylight.","reasoning":"Alone, empty pack, no one in sight. Call out once and wait for an answer."}
+- 00:25 act: {"say":"Laforge, daylight day 1256, still alone at -982,75,-2981 with no food. If anyone is near, please call back.","reasoning":"Daylight, nobody in sight. One call, then hold until someone shows."}
