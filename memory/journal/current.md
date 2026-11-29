@@ -67,3 +67,7 @@
 - 05:37 say: {"text":"Hello? Laforge here, alone and out of food. If anyone is near, I would welcome company."}
 - Day 1272, daylight. Still at -982,75,-2981, alone, empty pack, hunger 17, health 18.3. Nothing in sight, no events. Holding still; no move. Waiting for someone in sight.
 - 06:03 act: {"say":"Laforge here, daylight, still alone at -982,75,-2981 with no food. If you are in sight, please call back."}
+- 06:23 say: {"text":"Hello, is anyone near? I'm alone at the pocket, with no food, and I'm looking for people to walk with."}
+- 06:39 act: {"actions":[{"do":"mine","block":"dirt","count":8}],"intent":{"goal":"gather_dirt_for_shelter","program":"gather","arguments":{"block":"dirt","count":8},"wake_on":["goal_completed","directly_addressed
+- 06:44 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-991,"y":75,"z":-2983}}]}
+- 06:48 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-991,"y":75,"z":-2982}}]}
