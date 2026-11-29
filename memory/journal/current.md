@@ -53,3 +53,5 @@
 - 00:43 act: {"say":"Still here at the same spot. If anyone hears me, I would welcome a hand toward the Stores."}
 - 00:56 act: {"say":"Hello? I'm Geordi, alone here with no food. If anyone is near, I'd be glad of company.","actions":[]}
 - 01:08 act: {"say":"Laforge here, alone at the grey stone edge with no pack. Anyone near, please call out. I am looking for food and company."}
+- 01:37 say: {"text":"Is anyone near? I'm alone at dusk with an empty pack. I'll hold still here until morning."}
+- 02:16 say: {"text":"Morning. I'm still at -982,75,-2981, alone and out of food. If anyone is near, please answer."}
