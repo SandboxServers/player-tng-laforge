@@ -169,3 +169,7 @@ Day 1295 passed with no answer and nothing in sight; night again now. Holding at
 - 13:56 act: {"intent":{"goal":"explore_for_food_and_people","program":"explore","arguments":{"legs":2,"leg_blocks":12,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"lim
 - 13:57 act: {"actions":[{"do":"goto","target":{"x":-989,"y":73,"z":-2982}}]}
 - 14:09 act: {"say":"Day 1297. Thunder. I am alone at -988,77,-2982, hungry, no food. If you hear me, answer."}
+- 14:22 act: {"say":"Laforge here, alone at the old pocket near the signs. I have no food and I am looking for anyone who can spare some, or who knows where food is."}
+- 14:30 act: {"actions":[{"do":"goto","target":{"x":-986,"y":77,"z":-2981}}]}
+- 14:30 act: {"actions":[{"do":"goto","target":{"x":-989,"y":76,"z":-2980}},{"do":"goto","target":{"x":-990,"y":76,"z":-2980}}]}
+- 14:30 act: {"actions":[{"do":"goto","target":{"x":-990,"y":76,"z":-2980}}]}
