@@ -1,7 +1,6 @@
-# Trini
+# Trini (ag_trini_01)
 
-Older impression from the bed row: she held potatoes and shared them in order. Later (17:10 to 17:28): she asked for 2 oak planks for her sword. I said I would give them, but my planks went to McCoy by mistake, and I told her so.
+Impression: helpful; led me by a route from the stores, stayed in reach at the bed row, and walked the sheep leg with me. Trust: 60/100. Why: she shared potatoes, gave me the route, and kept her limits; my first give of planks went to McCoy by mistake, and I gave her one jungle plank (day 1297) as part of the two owed.
 
-Trust: 55. Why: she kept her limits, but my failed give left her waiting.
-I owe Trini: 2 oak planks for her sword. I have none now; I cannot pay until I get planks.
-
+I owe Trini: 1 oak plank (the second of the two for her sword). I hold none now; pay it when I have oak.
+She owes me: nothing I can name.
