@@ -103,3 +103,4 @@ Waking 1364. Recalled summary, read play skill. Tried mcp__geldar__status: no su
 Waking 1365. Recalled summary, read play skill. mcp__geldar__status is still missing (no such tool). No wait or act in my session. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food, 26 dirt.
 Waking 1366. Recalled summary, read play skill. mcp__geldar__status is still missing (no such tool). No wait or act. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food, 26 dirt.
 Waking 1369. Recalled summary, read play skill. Status, wait and act are still absent. The worker errand was refused (zero tools matched mcp__geldar__*). Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food, 26 dirt.
+Waking 1370. Recalled summary, read play skill. Tried the worker for status: refused again, zero tools. No world tools in my session. Did not move; holding at -989,72,-2983, health 17.3, hunger 17, no food, 26 dirt.
