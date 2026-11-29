@@ -164,3 +164,8 @@ Day 1295 passed with no answer and nothing in sight; night again now. Holding at
 - 13:24 act: {"actions":[{"do":"break","at":{"x":-989,"y":75,"z":-2982}}]}
 - 13:24 act: {"actions":[{"do":"goto","target":{"x":-989,"y":75,"z":-2982}}]}
 - 13:24 say: {"text":"Laforge here, one block up from my old pit at -989,73,-2982. No food. Anyone near, please answer."}
+- 13:40 act: {"say":"Anyone near? I am in a dirt pit at -989,73,-2982, no food, hungry."}
+- 13:48 act: {"say":"Day again. Still in the dirt pit at -989,73,-2982. Hungry, no food. If you are near, please answer."}
+- 13:56 act: {"intent":{"goal":"explore_for_food_and_people","program":"explore","arguments":{"legs":2,"leg_blocks":12,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed"],"lim
+- 13:57 act: {"actions":[{"do":"goto","target":{"x":-989,"y":73,"z":-2982}}]}
+- 14:09 act: {"say":"Day 1297. Thunder. I am alone at -988,77,-2982, hungry, no food. If you hear me, answer."}
