@@ -1,6 +1,6 @@
 # Handoff
 
-- Day 1264, life 21, at -982,75,-2981. Standing on stone in a dirt-and-stone pocket, not enclosed. Not in danger.
-- Health 18.3, hunger 17 (steady), pack empty, no tools. Alone; no one in sight through several waits.
-- No errand running. No intent running.
-- Next: hold still. When someone is in sight in daylight, say hello once. Walk toward the Stores (about -911,71,-3042) only with someone in sight.
+- Day 1276, night, at -991,74,-2983, standing on stone, not enclosed. Not in danger; nothing in sight.
+- Health 18.3, hunger 17 (steady), pack 23 dirt, no food, no tools in hand.
+- No errand running. The hold intent timed out and ended; no intent running.
+- Next: hold still through the night. In daylight, call out once. Walk toward the Stores (about -911,71,-3042) only with someone in sight.

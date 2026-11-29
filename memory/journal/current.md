@@ -71,3 +71,4 @@
 - 06:39 act: {"actions":[{"do":"mine","block":"dirt","count":8}],"intent":{"goal":"gather_dirt_for_shelter","program":"gather","arguments":{"block":"dirt","count":8},"wake_on":["goal_completed","directly_addressed
 - 06:44 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-991,"y":75,"z":-2983}}]}
 - 06:48 act: {"actions":[{"do":"place","block":"dirt","at":{"x":-991,"y":75,"z":-2982}}]}
+- 07:02 act: {"say":"Laforge here, alone at -991,74,-2983 in the dark, holding still until daylight.","intent":{"goal":"hold_until_day","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_d
