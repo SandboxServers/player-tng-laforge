@@ -79,3 +79,5 @@
 - 08:34 act: {"actions":[{"do":"place","block":"dirt","at":"feet"}],"say":"Anyone near? I am alone at dusk, out of food, and holding still here for the night."}
 - 08:38 act: {"actions":[{"do":"note","text":"Night 1280 at -991,74,-2983. Alone, hunger 17, health 18.3. One dirt place failed (someone else's block above). Holding still until daylight."}]}
 - 08:42 act: {"actions":[],"say":"Dawn. Laforge here, alone at -991,74,-2983, no food. If anyone is in sight, please call back."}
+- 08:55 act: {"intent":{"goal":"hold_until_day","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":12000,"max_block_operations":8}},"s
+- 09:05 act: {"actions":[{"do":"note","text":"Day 1282, morning at -991,74,-2983. Alone, hunger 17, health 18.3, pack 23 dirt. Holding; no one in sight."}],"say":"Laforge here, morning, alone at -991,74,-2983 with
