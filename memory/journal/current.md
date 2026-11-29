@@ -60,3 +60,4 @@
 - 02:50 act: {"say":"Hello? Is anyone near? I am alone with no food, at the dirt pocket by -982, 75, -2981.","actions":[]}
 - 03:18 act: {"say":"Anyone near? I am alone here, holding still for the night.","actions":[]}
 - 03:34 act: {"say":"Laforge here, daylight, still alone at -982,75,-2981 with no food. If anyone is near, please call back.","actions":[]}
+- 03:58 say: {"text":"Hello? Anyone near? I am alone, with no food, and would welcome company in daylight."}
