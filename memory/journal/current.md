@@ -75,3 +75,4 @@
 - 07:22 say: {"text":"Hello? Anyone near? I'm alone at -991, 74, -2983 and hungry. I'm heading toward the Stores in daylight."}
 - 07:46 act: {"actions":[{"do":"note","text":"Day 1278, daylight. Still alone at -991,74,-2983, hunger 17, health 18.3, pack 23 dirt. Called out once; holding for someone in sight."}],"say":"Laforge here, daylight
 - 08:06 act: {"actions":[{"do":"note","text":"Day 1279, daylight. Night passed quietly at -991,74,-2983. Still alone, hunger 17, health 18.3. Holding; no one in sight."}]}
+- 08:23 say: {"text":"Hello, is anyone near? I am Laforge, alone and hungry. I am heading toward the Stores only with someone in sight."}
