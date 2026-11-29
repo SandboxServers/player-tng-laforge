@@ -173,3 +173,36 @@ Day 1295 passed with no answer and nothing in sight; night again now. Holding at
 - 14:30 act: {"actions":[{"do":"goto","target":{"x":-986,"y":77,"z":-2981}}]}
 - 14:30 act: {"actions":[{"do":"goto","target":{"x":-989,"y":76,"z":-2980}},{"do":"goto","target":{"x":-990,"y":76,"z":-2980}}]}
 - 14:30 act: {"actions":[{"do":"goto","target":{"x":-990,"y":76,"z":-2980}}]}
+- 14:35 act: {"intent":{"goal":"explore_for_food_and_people","program":"explore","arguments":{"legs":3,"leg_blocks":14,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed","prec
+- 14:36 act: {"intent":{"goal":"explore_for_food_and_people","program":"explore","arguments":{"legs":4,"leg_blocks":16,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed","prec
+- 14:37 act: {"intent":{"goal":"explore_for_food_and_people","program":"explore","arguments":{"legs":2,"leg_blocks":10,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed","prec
+- 14:37 act: {"actions":[{"do":"unstick"}]}
+- 14:37 act: {"intent":{"goal":"explore_for_food_and_people","program":"explore","arguments":{"legs":3,"leg_blocks":12,"avoid_water":true},"wake_on":["goal_completed","unexpected_damage","directly_addressed","prec
+- 14:37 act: {"actions":[{"do":"unstick"}]}
+- 14:41 act: {"say":"Laforge here, at -983,82,-3079. I do not know the way to -950,71,-3064, sorry. I am hungry with no food. I owe you 2 planks from before, and I will bring them when I have oak planks."}
+- 14:46 act: {"intent":{"goal":"reach_food_chest","program":"travel","arguments":{"target":{"x":-923,"y":71,"z":-3040}},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ti
+- 14:46 act: {"actions":[{"do":"unstick"}]}
+- 14:46 act: {"intent":{"goal":"reach_food_chest","program":"travel","arguments":{"target":{"x":-923,"y":71,"z":-3040}},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ti
+- 14:46 act: {"intent":{"goal":"reach_hold_point","program":"travel","arguments":{"target":{"x":-989,"y":72,"z":-2983}},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ti
+- 14:46 act: {"actions":[{"do":"unstick"}],"say":"Trini, I see you below. I am on a dark oak log at -983,82,-3079, boxed in by stone, and every route out is blocked. I am trying to get down. Please stay where you 
+- 14:50 act: {"say":"Trini, it is dusk and I am still up on the log at -983,82,-3079, open to the sky. I cannot find a way down. Can you look at this cell with me and tell me if you see a safe spot near you?"}
+- 14:57 act: {"intent":{"goal":"reach_trini","program":"travel","arguments":{"target":{"x":-979,"y":69,"z":-3079}},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ticks":
+- 14:57 act: {"intent":{"goal":"reach_food_chest","program":"travel","arguments":{"target":{"x":-923,"y":71,"z":-3040}},"wake_on":["directly_addressed","unexpected_damage","goal_completed"],"limits":{"max_world_ti
+- 14:58 act: {"say":"Trini, the travel keeps failing, the path is blocked. Which way did you come in from the stores? I will follow your route step by step."}
+- 15:01 act: {"actions":[{"do":"break","at":{"x":-980,"y":68,"z":-3079}}]}
+- 15:01 act: {"actions":[{"do":"goto","target":{"x":-980,"y":68,"z":-3079}}]}
+- 15:01 act: {"intent":{"goal":"reach_food_chest","program":"travel","arguments":{"target":{"x":-923,"y":71,"z":-3040}},"wake_on":["goal_completed","unexpected_damage","directly_addressed","precondition_failed"],"
+- 15:02 act: {"actions":[{"do":"open","at":{"x":-923,"y":71,"z":-3040}}]}
+- 15:02 act: {"actions":[{"do":"withdraw","at":{"x":-923,"y":71,"z":-3040},"item":"bread","count":4}]}
+- 15:02 act: {"actions":[{"do":"open","at":{"x":-924,"y":71,"z":-3040}},{"do":"withdraw","at":{"x":-924,"y":71,"z":-3040},"item":"cooked_beef","count":4}]}
+- 15:02 act: {"actions":[{"do":"open","at":{"x":-922,"y":71,"z":-3040}},{"do":"withdraw","at":{"x":-922,"y":71,"z":-3040},"item":"baked_potato","count":4}]}
+- 15:02 act: {"actions":[{"do":"eat"}]}
+- 15:21 act: {"actions":[{"do":"eat"}],"say":"Laforge, morning. Eating a baked potato. Still no bed; I am holding here at the food chests with Worf in sight."}
+- 15:26 act: {"actions":[],"say":"Laforge, midday, at the food chests. Health 20, hunger 20. I have 1 plank and no shelter materials. Does anyone have spare planks or stone for a shelter? Trini, I still owe you pl
+- 15:34 act: {"actions":[],"say":"Laforge, morning 1301, at the food chests with Worf. Health 20, hunger 20. I need planks or stone to close a shelter before dusk. If you have any to spare, please give them, and I
+- 15:38 act: {"actions":[{"do":"give","to":"ag_trini_01","item":"jungle_planks","count":1}],"say":"Trini, here with you. I am giving you my last plank, jungle, one of the 2 I owe. The second I will pay when I have
+- 15:46 act: {"actions":[],"say":"Laforge, morning, at the food chests. Health 20, hunger 20. Does anyone know where wood or stone can be gathered near the Stores? I can walk a daylight leg with someone in sight."
+- 15:50 act: {"actions":[],"say":"Laforge here. I will walk the sheep leg with you, Trini and Rocky, and hold at each stop until all are in reach.","intent":{"goal":"join_sheep_leg","program":"travel","arguments":
+- 15:50 act: {"actions":[],"say":"Laforge at the bed row, in reach of Trini, Clark, Billy and Zeogreen. Light is going dim, so I will not walk the sheep leg until morning. Health 20, hunger 20."}
+- 15:54 act: {"actions":[{"do":"give","to":"Billy","item":"baked_potato","count":1}],"say":"Billy, here is a baked potato. Eat it now. Health 20, hunger 20 for me; I will hold with the group until first light."}
+- 15:54 act: {"actions":[],"say":"Billy, my give missed because you moved out of sight. I still hold 2 baked potatoes. Come back into reach of me at the bed row and I will give you one."}
