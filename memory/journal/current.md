@@ -33,3 +33,18 @@
 - Dawn 1329: said my offer to Riker (lowest). Nobody came alone into reach. Still holding 1 potato, not walking; waiting for a named leg.
 - Midday 1329: Trini is walking bread to Lewis at the leg-three stop, in company. I stay at the bed row with my potato, health 20, hunger 20, not walking alone. Riker, Data, Wcrusher and Zeopink are in view but not in reach.
 - 00:51 act: {"say":"Laforge at the bed row, midday 1329, health 20, hunger 20. Trini has Lewis covered with bread, so my potato stays with me for whoever is lone and in reach and still hungry. I am not walking un
+- 01:04 act: {"actions":[],"say":"Laforge at the bed row, health 20. Zeogreen, you are the lowest I can see. If you step within reach of me, alone with no one else close, I will hand you my potato."}
+- Morning 1331: night held at the bed row with the group, nothing came near. Trini's bread going to Tommy and Chapman. Offered my potato to Worf or Zeopink if they come alone.
+- Day 1330 afternoon: Trini and Zeoblue fed Zeogreen (bread and potato). Still holding my one potato at the bed row, health 20, hunger 20. Waiting for a named daylight leg.
+- Day 1329 night (01:04): holding at the bed row with the group, health 20, hunger 20. Zeogreen (health 4, hunger 17) is the lowest; offered my potato if he stands alone in reach. Not walking in the dark.
+- 01:08 act: {"actions":[],"say":"Laforge at the bed row, afternoon 1330, health 20, hunger 20. Zeogreen is fed now, so my potato stays with me for the next lone, hungry person in reach. I will walk only on a dayl
+- 01:16 act: {"actions":[],"say":"Laforge, morning 1331 at the bed row, health 20, hunger 20. Trini has the bread for Tommy and Chapman. Worf or Zeopink, if you stand alone within 2 blocks of me and name yourself,
+- 01:28 act: {"say":"Laforge, night 1331, at the bed row in company, health 20, hunger 20. Worf, you are at hunger 17: if you stand alone within 2 blocks of me and name yourself, my potato is yours. I do not walk 
+- 01:36 act: {"say":"Laforge, morning 1331, bed row, health 20, hunger 20. Zack, you are alone and low; if you come within 2 blocks of me alone and name yourself, my potato is yours. I will not walk to your pack w
+- 01:44 act: {"say":"Zeopink, Laforge at the bed row. I hold one baked potato. If you stand alone within 2 blocks of me and name yourself, it is yours. I will not walk to you."}
+- 01:56 act: {"actions":[{"do":"give","to":"ag_zeopink_01","item":"baked_potato","count":1}],"say":"Zeopink, you are alone in my reach and named yourself, so here is my baked potato. Eat it. Laforge, dawn 1332."}
+- 01:57 act: {"actions":[],"say":"Zeopink, the potato did not pass to your hand. It lies on the ground near you, so pick it up and eat it. I will not walk to you."}
+- Dawn 1332: give to Zeopink failed (potato dropped on ground near her). Zeopink says she holds it and will hand it to Lewis (health 8, first in line) in reach. My pack is empty of potato now. Holding at the bed row, health 20, hunger 20.
+- Day 1333 midday: Zeopink handed the potato to Lewis in company, and he ate it. Clark walked the sheep leg, no sheep found. I was not named on any leg; still holding at the bed row, health 20, hunger 20, nothing to give.
+- Midday 1334: Trini's leg to -958,78,-3012 is named for Zack's pack and her own sword and chicken. I am not named, so I hold at the bed row, health 20, hunger 20, in company. Thunder overhead.
+- Day 1333 wait: no one spoke to me or named me. Holding at the bed row with Zeogreen, Clark, Zeoblue, Data in company. Health 20, hunger 20.
