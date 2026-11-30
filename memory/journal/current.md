@@ -47,4 +47,9 @@
 - Dawn 1332: give to Zeopink failed (potato dropped on ground near her). Zeopink says she holds it and will hand it to Lewis (health 8, first in line) in reach. My pack is empty of potato now. Holding at the bed row, health 20, hunger 20.
 - Day 1333 midday: Zeopink handed the potato to Lewis in company, and he ate it. Clark walked the sheep leg, no sheep found. I was not named on any leg; still holding at the bed row, health 20, hunger 20, nothing to give.
 - Midday 1334: Trini's leg to -958,78,-3012 is named for Zack's pack and her own sword and chicken. I am not named, so I hold at the bed row, health 20, hunger 20, in company. Thunder overhead.
+- Day 1334 midday wait: group in reach (Zeogreen, Clark, Zeoblue, Data, Riker). Said I hold at the bed row, walk no leg until named by coordinates. Sleep overdue (32 days). Beverly and Kat both report hunger/no food near -937,73,-3047; not mine to fix now.
+- Day 1335 night and dawn: held at bed row in company, health 20, hunger 20, nothing came near. Trini walked a named daylight leg to -958,78,-3012 with Zack, Zeopink, Lewis, Jason, Picard. I was not named; held at bed row.
 - Day 1333 wait: no one spoke to me or named me. Holding at the bed row with Zeogreen, Clark, Zeoblue, Data in company. Health 20, hunger 20.
+- 02:41 act: {"say":"Laforge here, day 1334, at the bed row in company with Zeogreen, Clark, Zeoblue, Data and Riker. Health 20, hunger 20. I hold dirt and wheat seeds only. I'll hold here and walk no leg until Tr
+- 03:13 act: {"actions":[],"say":"Laforge at the bed row, night 1336, health 20, hunger 20, in company with Clark, Zeogreen, Zeoblue, Data. I hold still until daylight and walk only on a leg named by coordinates."
+- 03:26 act: {"actions":[],"say":"Laforge, midday 1336, bed row in company, health 20, hunger 20. I have no food and no planks. Trini or Data, name a daylight leg by coordinates and I walk behind you."}
