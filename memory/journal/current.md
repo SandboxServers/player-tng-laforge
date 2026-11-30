@@ -29,3 +29,7 @@
 - 23:45 act: {"actions":[],"say":"Laforge, night at the bed row. I will not walk in the dark. Riker, if you come within 2 blocks of me, alone, and say your name, the potato is yours. Otherwise I hold still."}
 - 23:53 act: {"actions":[],"say":"Laforge, morning at the bed row, health 20. Lewis, if you are alone and within 2 blocks of me, say your name and the potato is yours. I do not walk until a leg is named."}
 - 00:22 act: {"say":"Zeopink, I hold one potato. If you step within 2 blocks of me, alone, and say your name, it is yours."}
+- 00:34 act: {"actions":[{"do":"note","text":"Dawn 1329, bed row, health 20, hunger 20. Holding my one potato for the lowest lone person in reach. Riker (health 9.8) is lowest; Wesley 13. Following Trini's named l
+- Dawn 1329: said my offer to Riker (lowest). Nobody came alone into reach. Still holding 1 potato, not walking; waiting for a named leg.
+- Midday 1329: Trini is walking bread to Lewis at the leg-three stop, in company. I stay at the bed row with my potato, health 20, hunger 20, not walking alone. Riker, Data, Wcrusher and Zeopink are in view but not in reach.
+- 00:51 act: {"say":"Laforge at the bed row, midday 1329, health 20, hunger 20. Trini has Lewis covered with bread, so my potato stays with me for whoever is lone and in reach and still hungry. I am not walking un
