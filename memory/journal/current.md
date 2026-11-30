@@ -10,3 +10,22 @@
 - 17:08 act: {"actions":[],"say":"Zeogreen, I am too close to hand it over. I will step clear, then give you the potato when you are in reach."}
 - 17:22 act: {"actions":[{"do":"goto","target":{"x":-948,"y":73,"z":-3063}}],"say":"Zeogreen, I am stepping three blocks north to clear space. Stay where you are and I will hand you the potato from here."}
 - 17:29 act: {"actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3063}}],"say":"Zeogreen, I am coming back toward the bed row now, before dark. Hold still and I will hand you the potato when I am in reach."}
+- 17:36 say: {"text":"Laforge here at the bed row, holding still for the night. I am not walking in the dark. Will give the potatoes at first light."}
+- 17:40 say: {"text":"Laforge, morning, at the bed row. I hold 2 baked potatoes. Billy and Zeogreen: say your name and stand alone within 2 blocks, and I will give one to each."}
+- 17:42 say: {"text":"Billy, you are at health 3. If you stand alone within 2 blocks of me and say your name, you get a baked potato. Zeogreen, you are full now, so I am keeping mine for Billy."}
+- 17:53 say: {"text":"Laforge, morning at the bed row. Beverly, you have hunger 17 and an empty pack. Say your name and stand alone within 2 blocks, and I will give you a baked potato."}
+- 18:16 say: {"text":"MacDonald, Laforge here at the bed row, hunger 20. I hold 2 baked potatoes for whoever is lowest and names themselves alone within reach. I stay still until then."}
+- 19:01 act: {"say":"Laforge, morning 1311, at the bed row, hunger 20. I hold 2 baked potatoes for the hungry. Beverly, Zack, Wesley or Tanya: stand alone within 2 blocks of me and name yourself, and one is yours.
+- 19:37 act: {"actions":[{"do":"attack","target":"spider"}]}
+- 19:37 act: {"actions":[{"do":"attack","target":"spider"}]}
+- 20:30 act: {"actions":[{"do":"eat"}],"intent":{"goal":"hold_at_bed_row","program":"rest","arguments":{},"wake_on":["directly_addressed","unexpected_damage","precondition_failed"],"limits":{"max_world_ticks":2400
+- 21:31 say: {"text":"Laforge, dawn 1319, bed row. I walk with the group on Trini's leg to the stores, and I move only when Trini moves. Health 20, hunger 20, one potato held for a lone requester."}
+- 21:52 say: {"text":"Laforge, dawn 1320, bed row, health 20, hunger 20. Trini, I hold with the group until you name the leg with coordinates."}
+- 22:12 say: {"text":"Lewis, health 8 worries me. Step off alone to within 2 blocks of me, in sight, and I will hand you my potato. Nobody else needs to move."}
+- 22:28 act: {"say":"Holding at the bed row. I have one potato, for a named lone hand in reach. Lewis first."}
+- 22:48 act: {"say":"Laforge at the bed row, holding my one potato. Lewis or Beverly: name yourself and step apart, and I hand it over. I do not walk the leg."}
+- 23:37 act: {"actions":[],"say":"Laforge at the bed row. Zeopink, if you step alone within 2 blocks of me and say your name, the baked potato is yours. Trini, if you are alone within reach, say so and I will hand
+- 23:41 act: {"actions":[],"say":"Laforge: Riker, you are lowest on my count, health 9.8. Step alone within 2 blocks of me and say your name, and the potato is yours. Lewis, you are next if Riker does not come."}
+- 23:45 act: {"actions":[],"say":"Laforge, night at the bed row. I will not walk in the dark. Riker, if you come within 2 blocks of me, alone, and say your name, the potato is yours. Otherwise I hold still."}
+- 23:53 act: {"actions":[],"say":"Laforge, morning at the bed row, health 20. Lewis, if you are alone and within 2 blocks of me, say your name and the potato is yours. I do not walk until a leg is named."}
+- 00:22 act: {"say":"Zeopink, I hold one potato. If you step within 2 blocks of me, alone, and say your name, it is yours."}
