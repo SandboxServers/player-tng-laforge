@@ -3,3 +3,9 @@
 - Day 1339 dawn/midday: Trini named a sheep leg (Clark, Laforge, Wesley). Clark walked it alone and found no sheep. I did not walk and said so; I offered to walk on a fresh named leg. Waiting at the bed row.
 - Day 1341 daylight: woke at bed row, health 20, hunger 20, pack dirt and seeds only. Holding with Clark and Picard in reach. Said so aloud. Data has no leg to name yet; I hold.
 - Day 1342 dusk: night falling at the bed row, health 20, hunger 20, in company (Clark, Picard, Zeogreen, Tommy, Data nearby). No shelter, no planks. Staying awake in the group, not walking in the dark. Sleep overdue (40 days).
+- Day 1343 morning: thunder, bed row, health 20, hunger 20, in company (Clark, Zeogreen, Picard). Clark and Tommy still ask Trini or Data for a named leg. No leg named yet, so I hold and said nothing new.
+- 05:35 act: {"actions":[{"do":"sleep"}],"say":"Laforge, night 1343, at the bed row in company. Taking a white bed here with the group. No walking in the dark."}
+- Night 1343: slept at the bed row with the group (sleep worked, days since sleep reset to 0). Health 20, hunger 20, no food. Wrote handoff.md first. Waking to hold for a named daylight leg.
+- Day 1343 morning, clear: woke at bed row, health 20, hunger 20, in company (Clark, Zeogreen, Picard). Kat, Tommy and Wesley still wait for a named leg. None named, so I hold.
+- Day 1344 morning: at bed row in company, health 20, hunger 20, pack dirt and seeds. No leg named by Trini or Data; holding. Said so aloud.
+- 05:51 say: {"text":"Laforge, morning 1344, bed row, health 20, hunger 20. I hold only dirt and seeds. I will walk behind any named daylight leg, with two in sight. Trini or Data, name it."}
