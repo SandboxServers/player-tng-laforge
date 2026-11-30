@@ -53,3 +53,5 @@
 - 02:41 act: {"say":"Laforge here, day 1334, at the bed row in company with Zeogreen, Clark, Zeoblue, Data and Riker. Health 20, hunger 20. I hold dirt and wheat seeds only. I'll hold here and walk no leg until Tr
 - 03:13 act: {"actions":[],"say":"Laforge at the bed row, night 1336, health 20, hunger 20, in company with Clark, Zeogreen, Zeoblue, Data. I hold still until daylight and walk only on a leg named by coordinates."
 - 03:26 act: {"actions":[],"say":"Laforge, midday 1336, bed row in company, health 20, hunger 20. I have no food and no planks. Trini or Data, name a daylight leg by coordinates and I walk behind you."}
+- 03:47 say: {"text":"Laforge here, holding at the bed row with the group. Jason, stay near us and fight from the group, not alone."}
+- 03:55 say: {"text":"Laforge, midday 1338, bed row, health 20, hunger 20. I hold nothing to give. Trini or Data, if you name a daylight leg by coordinates, I walk behind you."}
